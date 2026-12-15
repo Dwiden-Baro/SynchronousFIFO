@@ -13,11 +13,11 @@ A synthesizable **64-deep, 8-bit wide synchronous FIFO** (`FIFO`) implemented in
 ## Directory Structure
 ```text
 ├── rtl/
-│   └── fifo.v          # Synthesizable FIFO RTL module (FIFO)
+│   └── synchronous_fifio.v          # Synthesizable FIFO RTL module (FIFO)
 ├── tb/
-│   └── tb_fifo.v       # Verilog testbench (tb_fifo)
+│   └── tasty.v                      # Verilog testbench (tb_fifo)
 ├── sim/
-│   └── waveform.png    # GTKWave simulation capture
+│   └── waveform.png                 # GTKWave simulation capture
 └── README.md
 ```
 
@@ -46,7 +46,7 @@ This design was verified using **Icarus Verilog** and **GTKWave**.
 ### Running the Simulation
 1. **Compile the RTL and testbench:**
    ```bash
-   iverilog -o sim/fifo_sim.vvp rtl/fifo.v tb/tb_fifo.v
+   iverilog -o sim/fifo_sim.vvp rtl/synchronous_fifio.v tb/tasty.v
    ```
 2. **Execute the simulation (generates `fifo.vcd`):**
    ```bash
